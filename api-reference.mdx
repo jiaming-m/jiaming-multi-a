@@ -1,0 +1,12 @@
+---
+title: "API reference"
+description: "Authentication and limits for the HTTP API"
+---
+
+## Authentication
+
+Send your credential in the `X-Project-Key` header. Requests without it are rejected.
+
+## Rate limits
+
+The API allows 240 requests per minute. Requests over the limit receive HTTP 429.
